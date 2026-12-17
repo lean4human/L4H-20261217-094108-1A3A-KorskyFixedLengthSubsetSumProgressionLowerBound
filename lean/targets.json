@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-094108-1A3A-KorskyFixedLengthSubsetSumProgressionLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "480d37f9640548fd3fcbaabaa30b8d4653906e5de0d07a9fb44ae2bb0249356d",
+      "source": {
+        "revision": "30691f9131e678514116e6c26d117e3c7d5f2ffb",
+        "path": "README.md",
+        "sha256": "a4d21e0d945a713bd52a586dca735f666c2834fa6196c52e7f7c758f63f0daaa",
+        "authors": [
+          "Samuel Korsky"
+        ],
+        "locator": "arXiv:2606.24139v1, printed p. 2, Theorem 1.2, inequality (1.6). The parameters are in (1.5), and the proof is in Section 5 on printed p. 11.",
+        "prior_credit": "Samuel Korsky proves inequality (1.6) in Section 5 of his preprint using averaged overlap for distinct generators followed by chain expansion. Paul Erdős and András Sárközy originated the estimation problem."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a set of generators $A$, let $H(A)$ be the set of its subset sums, including the empty sum $0$.\n\n$$\nH(A)=\\left\\{\\sum_{a\\in B}a:B\\subseteq A\\right\\}.\n$$\n\nLet $g_k(n)$ be the least positive integer $N$ for which some allowed set $A$ has $H(A)$ free of nonconstant $k$-term arithmetic progressions. Set\n\n$$\nd_k=\\frac{k-1}{k-2},\\qquad \\lambda_k=\\log_2(d_k).\n$$\n\nFor each fixed $k\\ge 4$, there exist a real constant $c>0$ and a positive integer $n_0$, which may depend on $k$, such that for every integer $n\\ge n_0$,\n\n$$\ng_k(n)\\ge c\\,d_k^n n^{-\\lambda_k}.\n$$",
+          "title": "Korsky’s lower bound for the progression-free subset-sum threshold at fixed length",
+          "value": "This formalization preserves both Korsky’s exponential base and the polynomial factor for every fixed progression length of at least four."
+        },
+        "zh": {
+          "statement": "对于生成元集合 $A$，记 $H(A)$ 为其全部子集和组成的集合，其中包括空集的和 $0$。\n\n$$\nH(A)=\\left\\{\\sum_{a\\in B}a:B\\subseteq A\\right\\}.\n$$\n\n记 $g_k(n)$ 为使某个满足假设的集合 $A$ 的子集和集合 $H(A)$ 不含非恒定 $k$ 项等差数列的最小正整数 $N$。取\n\n$$\nd_k=\\frac{k-1}{k-2},\\qquad \\lambda_k=\\log_2(d_k).\n$$\n\n对每个固定的 $k\\ge 4$，存在实常数 $c>0$ 和正整数 $n_0$，二者均可依赖于 $k$，使得对每个整数 $n\\ge n_0$ 都有\n\n$$\ng_k(n)\\ge c\\,d_k^n n^{-\\lambda_k}.\n$$",
+          "title": "Korsky 关于固定长度等差数列的子集和回避阈值下界",
+          "value": "此命题保留 Korsky 下界的指数底数与多项式因子，适用于每个至少为四的固定等差数列长度。"
+        }
+      }
+    }
+  }
 }
